@@ -22,7 +22,7 @@ export default function Footer() {
             </nav>
             <KoFiButton
               color="#f06f52"
-              id="H2H2OBC05"
+              id="F0I82CSISG"
               label="Buy me a Tea"
               radius="12px"
             />
